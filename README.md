@@ -8,7 +8,7 @@ fisioterapi), sendi lengan robot, sudut lutut, atau engsel apa pun yang
 mau diukur tekukannya — tanpa busur derajat, tanpa kira-kira dari mata.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/tWWaRzG56Gs
 
 ## Komponen
 
